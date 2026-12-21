@@ -1,0 +1,16 @@
+{
+  "name": "shingo-no-gakkou-online",
+  "version": "1.0.0",
+  "description": "しんごの学校 マルチプレイ＆ゲーム配信サーバー (Render用)",
+  "main": "server_online.js",
+  "scripts": {
+    "start": "node server_online.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "peer": "^1.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
